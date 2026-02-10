@@ -1,0 +1,14 @@
+plugins {
+  id "java"
+  id "org.sonarqube" version '5.0.0.4638'
+}
+
+project.version = 1.0-SNAPSHOT
+
+sonar {
+  properties {
+    property "sonar.projectKey", "claire-villard-sonarsource_test-public-project"
+    property "sonar.organization", "claire-villard-sonarsource"
+    property "sonar.host.url", "https://cvillard.eu.ngrok.io"
+  }
+}
